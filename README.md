@@ -10,7 +10,6 @@ short_description: Loan default scoring app with Streamlit.
 ---
 
 Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
-
 # Loan Default Prediction
 
 End-to-end fintech credit-scoring project built from Lending Club loan performance data.
