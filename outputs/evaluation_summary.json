@@ -1,0 +1,27 @@
+{
+  "threshold": 0.35,
+  "metrics": {
+    "logistic_regression": {
+      "auc": 0.7299393153652982,
+      "ks": 0.33915636065958443,
+      "gini": 0.4598786307305964
+    },
+    "decision_tree": {
+      "auc": 0.7194406314168733,
+      "ks": 0.31995852265455005,
+      "gini": 0.4388812628337466
+    },
+    "xgboost": {
+      "auc": 0.739753325848874,
+      "ks": 0.3515784323136653,
+      "gini": 0.479506651697748
+    },
+    "lightgbm": {
+      "auc": 0.7399520467727102,
+      "ks": 0.35212004209508374,
+      "gini": 0.4799040935454204
+    }
+  },
+  "ks_lightgbm": 0.35212004209508374,
+  "train_test_split": "recomputed with the same random_state for reproducibility"
+}
