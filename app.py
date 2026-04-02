@@ -536,6 +536,17 @@ def main() -> None:
     else:
         render_visualization(feature_importance, training_summary, evaluation_summary)
 
+    st.markdown(
+        "---\n"
+        "<div style='text-align:center; color:#9db8df; padding:0.75rem 0 0.5rem 0;'>"
+        "Built by <a href='https://github.com/Divyanshi018572' target='_blank' style='color:#8ec3ff;'>Divyanshi</a> | "
+        "<a href='https://www.linkedin.com/in/divyanshi018572/' target='_blank' style='color:#8ec3ff;'>LinkedIn</a> | "
+        "<a href='https://github.com/Divyanshi018572' target='_blank' style='color:#8ec3ff;'>GitHub</a> | "
+        "<a href='https://huggingface.co/spaces/Divya499/SupplyChain-XGB' target='_blank' style='color:#8ec3ff;'>Live Demo</a>"
+        "</div>",
+        unsafe_allow_html=True,
+    )
+
 
 if __name__ == "__main__":
     main()
