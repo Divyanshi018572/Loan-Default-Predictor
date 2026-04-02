@@ -1,0 +1,33 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Large/local datasets and extracted archives
+archive.zip
+archive_extracted/
+data/raw/*.csv
+data/raw/*.gz
+
+# Generated training artifacts
+data/processed/*.csv
+models/*.pkl
+outputs/*.png
+outputs/*.json
+outputs/*.csv
+
+# Logs
+*.log
