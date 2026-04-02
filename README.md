@@ -1,3 +1,16 @@
+---
+title: Loan Default Predictor
+emoji: 🏦
+colorFrom: blue
+colorTo: green
+sdk: streamlit
+app_file: app.py
+pinned: false
+short_description: Loan default scoring app with Streamlit.
+---
+
+Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+
 # Loan Default Prediction
 
 End-to-end fintech credit-scoring project built from Lending Club loan performance data.
@@ -54,6 +67,12 @@ Download `accepted_2007_to_2018Q4.csv` and place it in `data/raw/`.
 
 I could not fetch the Kaggle file directly from this environment, so the project is built to run once you download it locally.
 
+## Live Demo
+
+Open the deployed Space here: [Loan Default Predictor on Hugging Face](https://huggingface.co/spaces/Divya499/SupplyChain-XGB)
+
+The live app includes the executive overview, model prediction workflow, insight dashboard, and visualization pages.
+
 ## Project Layout
 
 ```
@@ -63,17 +82,17 @@ requirements.txt
 README.md
 .gitignore
 data/
-	raw/ (local only; ignored)
-	processed/ (generated; ignored)
-	README.md
+  raw/ (local only; ignored)
+  processed/ (generated; ignored)
+  README.md
 docs/
-	11_Loan_Default_Instructions.md
-	README.md
+  11_Loan_Default_Instructions.md
+  README.md
 pipeline/
-	01_eda.py
-	02_preprocessing.py
-	03_train.py
-	04_evaluate.py
+  01_eda.py
+  02_preprocessing.py
+  03_train.py
+  04_evaluate.py
 models/ (generated; ignored)
 outputs/ (generated; ignored)
 ```
@@ -128,3 +147,7 @@ streamlit run app.py --server.port 8510
 - The preprocessing stage drops columns with more than 30% missing values.
 - LightGBM is used as the primary production model.
 - The app loads saved artifacts from `models/` and `outputs/`.
+
+---
+
+Built by [Divyanshi](https://github.com/Divyanshi018572) | [LinkedIn](https://www.linkedin.com/in/divyanshi018572/) | [GitHub](https://github.com/Divyanshi018572)
